@@ -1,5 +1,7 @@
 **Useful command-line invocations:**
 
+Disassemble a RISC-V program:
+
     $ riscv-objdump --disassemble-all --disassemble-zeroes --section=.text --section=.data /vagrant/riscv/riscv-elf/bin/pk > pk.asm
 
 Capture spike debug output to a file:
