@@ -1,6 +1,6 @@
 **Useful command-line invocations:**
 
-riscv-objdump --disassemble-all --disassemble-zeroes --section=.text --section=.data /vagrant/riscv/riscv-elf/bin/pk > pk.asm
+`riscv-objdump --disassemble-all --disassemble-zeroes --section=.text --section=.data /vagrant/riscv/riscv-elf/bin/pk > pk.asm`
 
 **RISCV-instructions to GCC mapping:**
 
