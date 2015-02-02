@@ -1,0 +1,22 @@
+    ubuntu@riscv2:~/riscv-poky/build/tmp/sysroots$ find . -type f -executable -name "*gcc*"
+    ./x86_64-linux/usr/bin/riscv-poky-linux.gcc-cross-initial-riscv/riscv-poky-linux-gcc-4.9.1
+    ./x86_64-linux/usr/bin/riscv-poky-linux.gcc-cross-initial-riscv/riscv-poky-linux-gcc
+    ./x86_64-linux/usr/bin/riscv-poky-linux.gcc-cross-initial-riscv/riscv-poky-linux-gcc-ranlib
+    ./x86_64-linux/usr/bin/riscv-poky-linux.gcc-cross-initial-riscv/riscv-poky-linux-gcc-ar
+    ./x86_64-linux/usr/bin/riscv-poky-linux.gcc-cross-initial-riscv/riscv-poky-linux-gcc-nm
+    ./x86_64-linux/usr/bin/riscv-poky-linux/riscv-poky-linux-gcc-4.9.1
+    ./x86_64-linux/usr/bin/riscv-poky-linux/riscv-poky-linux-gcc
+        ./x86_64-linux/usr/bin/riscv-poky-linux/riscv-poky-linux-gcc-ranlib
+        ./x86_64-linux/usr/bin/riscv-poky-linux/riscv-poky-linux-gcc-ar
+    ./x86_64-linux/usr/bin/riscv-poky-linux/riscv-poky-linux-gcc-nm
+    ./x86_64-linux/usr/include/gcc-build-internal-riscv-poky-linux/riscv-poky-linux-testgcc
+    ./x86_64-linux/usr/include/gcc-build-internal-riscv-poky-linux/gcc/gcc-ranlib
+    ./x86_64-linux/usr/include/gcc-build-internal-riscv-poky-linux/gcc/gcc-cross
+    ./x86_64-linux/usr/include/gcc-build-internal-riscv-poky-linux/gcc/xgcc
+    ./x86_64-linux/usr/include/gcc-build-internal-riscv-poky-linux/gcc/gcc-ar
+    ./x86_64-linux/usr/include/gcc-build-internal-riscv-poky-linux/gcc/gcc-nm
+    ./x86_64-linux/usr/include/gcc-build-internal-initial-riscv-poky-linux/gcc/gcc-ranlib
+    ./x86_64-linux/usr/include/gcc-build-internal-initial-riscv-poky-linux/gcc/gcc-cross
+    ./x86_64-linux/usr/include/gcc-build-internal-initial-riscv-poky-linux/gcc/xgcc
+    ./x86_64-linux/usr/include/gcc-build-internal-initial-riscv-poky-linux/gcc/gcc-ar
+    ./x86_64-linux/usr/include/gcc-build-internal-initial-riscv-poky-linux/gcc/gcc-nm
