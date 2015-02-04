@@ -2,8 +2,8 @@
 
 Disassemble a RISC-V program:
 
-    $ riscv-objdump --disassemble-all --disassemble-zeroes --section=.text --section=.data /vagrant/riscv/riscv-elf/bin/pk > pk.asm
-
+    $ riscv64-unknown-elf-objdump --disassemble-all --section=.text --section=.data /vagrant/riscv/riscv-elf/bin/pk > pk.asm
+(--disassemble-zeroes option no longer works for me - j.g.)
 Capture spike debug output to a file:
 
     $ spike -d pk a.out 2>&1 | tee output.txt
