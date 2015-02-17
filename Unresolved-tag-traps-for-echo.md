@@ -32,4 +32,10 @@ Even with our simple call/return tagging discipline, we encounter situations whe
   - returning to `0x17854` (in `_flclose_r()`)
   - reason: syscall (also is a re-entrant function)
 
-It seems like tags don't survive syscalls for some reason (possibly context switches). This behavior is confirmed with a small test program.
+Return address tags don't survive syscall: this behavior is confirmed with a small test program. 
+
+In detail:
+This is due to how the `csrr*` instructions (control & status register instructions) behave. We set `TAG_CSR` to be 0 in `riscv/tagpolicy.h`, and this define is the problem: the `ra` register is involved in a `csrr` instruction that unsets its tag, which is otherwise preserved throughout the entire syscall. Setting `TAG_CSR` to 1 removes all notice of these traps (though this is too lenient).
+
+Obviously, the desired behavior would be for the return address to be saved on context switches, and restored at the end of the syscall, but this behavior depends on the kernel running.  
+We also need to consider what `csrr*` instructions do to the return address tag. Writing 0 would be fine if the tag bit weren't needed at all during a syscall, but otherwise `csrr*` instructions shouldn't touch the bit.
