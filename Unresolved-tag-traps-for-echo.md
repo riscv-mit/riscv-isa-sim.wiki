@@ -39,3 +39,7 @@ This is due to how the `csrr*` instructions (control & status register instructi
 
 Obviously, the desired behavior would be for the return address to be saved on context switches, and restored at the end of the syscall, but this behavior depends on the kernel running.  
 We also need to consider what `csrr*` instructions do to the return address tag. Writing 0 would be fine if the tag bit weren't needed at all during a syscall, but otherwise `csrr*` instructions shouldn't touch the bit.
+
+We should try running this on linux when it's easy to set up:  
+https://github.com/riscv/riscv-linux/blob/master/arch/riscv/kernel/entry.S
+shows that `%ra` is actually saved in the context (I think this is the syscall context?) and thus this may not be an issue on linux.
