@@ -1,6 +1,5 @@
 Even with our simple call/return tagging discipline, we encounter situations where we would incorrectly trap even in simple programs. Here are documented some of these instances for the `echo` test program run with no input. Some guesses as to why the traps are occurring are also provided; if they're wrong, go ahead and change them.
 
-
 - `ret` at `0x124e8` in `__register_exitproc()`  
   - was trying to return to 0x10030 in `_ftext()` (`jal atexit`)
   - reason: `atexit()` does a direct jump to the beginning of `__register_exitproc()` (`0x12438`)
@@ -32,3 +31,5 @@ Even with our simple call/return tagging discipline, we encounter situations whe
 - `ret` at `0x189ec` (three times) in `close()`
   - returning to `0x17854` (in `_flclose_r()`)
   - reason: syscall (also is a re-entrant function)
+
+It seems like tags don't survive syscalls for some reason (possibly context switches). This behavior is confirmed with a small test program.
