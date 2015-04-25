@@ -10,7 +10,13 @@ regt and wregt in spike:
 Disassemble a RISC-V program:
 
     $ riscv64-unknown-elf-objdump --disassemble-all --section=.text --section=.data /vagrant/riscv/riscv-elf/bin/pk > pk.asm
+
 (--disassemble-zeroes option no longer works for me - j.g.)
+
+or more simply:
+
+    $ riscv64-unknown-linux-gnu-objdump -S a.tag.riscv > a.tag.riscv.asm
+
 Capture spike debug output to a file:
 
     $ spike -d pk a.out 2>&1 | tee output.txt
