@@ -1,5 +1,12 @@
 **Useful command-line invocations:**
 
+regt and wregt in spike:
+
+    : wregt 0 a0 0x2
+    Tag write success
+    : regt 0 a0
+    0x00000000000101d0 tag: 0x0002
+
 Disassemble a RISC-V program:
 
     $ riscv64-unknown-elf-objdump --disassemble-all --section=.text --section=.data /vagrant/riscv/riscv-elf/bin/pk > pk.asm
